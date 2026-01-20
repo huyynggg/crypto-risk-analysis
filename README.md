@@ -1,8 +1,8 @@
 # Crypto Asset Risk & Volatility Analyzer 📈
 
-[![Tableau Public](https://img.shields.io/badge/Tableau-View_Interactive_Dashboard-E97627?style=for-the-badge&logo=tableau&logoColor=white)](YOUR_TABLEAU_PUBLIC_LINK_HERE)
+[![Tableau Public](https://img.shields.io/badge/Tableau-View_Interactive_Dashboard-E97627?style=for-the-badge&logo=tableau&logoColor=white)(https://public.tableau.com/views/CryptoAssetRiskVolatilityAnalysis/CryptoAssetRiskVolatilityAnalyzer?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 
-[![Dashboard Preview](dashboard_preview.png)](YOUR_TABLEAU_PUBLIC_LINK_HERE)
+[![Dashboard Preview](volatility_risk.png)](https://public.tableau.com/views/CryptoAssetRiskVolatilityAnalysis/CryptoAssetRiskVolatilityAnalyzer?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 
 ## 📖 Project Overview
 Investors often look at "Returns" but ignore "Risk." This project answers the question: **"Which cryptocurrency offers the best risk-adjusted return?"**
